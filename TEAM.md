@@ -17,5 +17,5 @@ decides in the moment who does what.
 - Rishi Malla
 - Dnyanesh Tamboli
 - Vinit
-- John Nazara
+- John Nazaren
 - Rajeev John
